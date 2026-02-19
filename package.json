@@ -1,0 +1,16 @@
+{
+    "name": "real-estate-platform",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "backend",
+        "frontend"
+    ],
+    "scripts": {
+        "start": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+        "install-all": "npm install"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
